@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Solid Ground Auckland">
+  <rect width="64" height="64" rx="14" fill="#1F3D2B"/>
+  <path d="M10 42h44v8H10z" fill="#D8CBB5"/>
+  <path d="M14 34h36v8H14z" fill="#8A5A36"/>
+  <path d="M18 26h28v8H18z" fill="#2F5D46"/>
+  <path d="M22 18h20v8H22z" fill="#C2410C"/>
+</svg>
